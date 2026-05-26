@@ -1,0 +1,6 @@
+{
+  "name": "المنصة الذكية للإسناد التربوي",
+  "description": "منصة ذكية متكاملة لتوليد وحساب جداول إسناد الأقسام لأساتذة التعليم الثانوي لثانوية محمد بوضياف بالجزائر وفق معايير بيداغوجية دقيقة وسرعة متناهية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
